@@ -1,0 +1,44 @@
+# WordPress core
+wp-admin/
+wp-includes/
+wp-*.php
+index.php
+license.txt
+readme.html
+
+# WordPress content generated/runtime
+wp-content/cache/
+wp-content/upgrade/
+wp-content/uploads/
+
+# Docker/local data
+*.sql
+*.sql.gz
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# WordPress default plugins/themes
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+wp-content/themes/
+
+# Accidental nested wp-content
+wp-content/wp-content/
